@@ -32,7 +32,7 @@ class AIService {
       maxRetries: 3,
       prompt: {
         system: '你是一个专业的汉语拼音标注助手。请为给定的汉字提供准确的拼音标注。',
-        template: '请为以下汉字提供拼音标注，返回JSON格式，包含每个汉字及其对应的拼音（不带声调符号，用数字表示声调）：\n\n汉字列表：{characters}\n\n要求：\n1. 返回标准JSON格式\n2. 拼音使用数字声调（如：ni3 hao3）\n3. 多音字请选择最常用的读音\n4. 格式：[{"character": "你", "pinyin": "ni3"}, {"character": "好", "pinyin": "hao3"}]'
+        template: '请为以下汉字提供拼音标注，返回JSON格式，包含每个汉字及其对应的拼音（带声调符号）：\n\n汉字列表：{characters}\n\n要求：\n1. 返回标准JSON格式\n2. 拼音使用自带声调（如：nǐ hǎo）\n3. 多音字请选择最常用的读音\n4. 格式：[{"character": "你", "pinyin": "nǐ"}, {"character": "好", "pinyin": "hǎo"}]'
       },
       fallback: {
         enabled: true,

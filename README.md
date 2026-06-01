@@ -5,6 +5,14 @@
 ![项目展示图](docs/images/showcase.png)
 *练字卡效果展示（截取）*
 
+## 🌐 在线试用
+
+不想先安装 Typst 和 Node.js 的话，可以直接打开在线 demo：上传生字字表 txt 或粘贴汉字列表，选择字体和田字格排版后生成 PDF。
+
+[![在线试用生字练习卡生成器](https://socialistic.ai/api/embed/handwriting-print-copybook-8fdc62?lang=zh)](https://socialistic.ai/zh/skill/handwriting-print-copybook-8fdc62?utm_source=github&utm_medium=readme&utm_campaign=20260601-kids-practice-toolsmiths&utm_content=badge)
+
+[在线打开 demo](https://socialistic.ai/zh/skill/handwriting-print-copybook-8fdc62?utm_source=github&utm_medium=readme&utm_campaign=20260601-kids-practice-toolsmiths&utm_content=hyperlink)
+
 ## ✨ 核心特性
 
 ### 🤖 AI 智能拼音生成
